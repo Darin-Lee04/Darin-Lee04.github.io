@@ -1,30 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Darin Lee — Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Darin Lee — Data Analyst Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <h1>Darin Lee</h1>
-    <p>...</p>
+
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="hero">
+    <nav class="topnav">
+      <span class="brand">darin.lee</span>
+      <div class="nav-links">
+        <a href="#work">work</a>
+        <a href="#stack">stack</a>
+        <a href="#about">about</a>
+        <a href="#contact">contact</a>
+      </div>
+    </nav>
+
+    <div class="query-block">
+      <pre class="query"><span class="kw">SELECT</span> role, focus
+<span class="kw">FROM</span> darin_lee
+<span class="kw">WHERE</span> status = <span class="str">'open_to_work'</span>;</pre>
+      <div class="query-result">
+        <p class="eyebrow">/ result</p>
+        <h1>Darin Lee</h1>
+        <p class="role">Data Analyst — turning raw tables into decisions</p>
+        <p class="pitch">I clean the messy stuff, model it, and build dashboards people actually open twice. Recent work spans SQL, R, Tableau, and Power BI.</p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View projects</a>
+          <a href="leedarin04@gmail.com" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+    </div>
   </header>
 
-  <section id="projects">
-    <h2>Projects</h2>
-    <!-- project cards here -->
-  </section>
+  <main>
+    <section id="work" class="section">
+      <div class="section-head">
+        <p class="eyebrow">/ 04 projects</p>
+        <h2>Selected work</h2>
+      </div>
 
-  <section id="about">
-    <h2>About</h2>
-    <p>Short bio</p>
-  </section>
+      <div class="project-grid">
 
-  <footer>
-    <a href="leedarin04@gmail.com">Email</a>
-    <a href="https://www.linkedin.com/in/darin-lee-8078062a9/">LinkedIn</a>
+        <article class="tile">
+          <div class="tile-top">
+            <span class="badge badge-tableau">Tableau</span>
+            <span class="tile-index">01</span>
+          </div>
+          <h3>Project title — Tableau</h3>
+          <p>One or two sentences on the question you answered and who it was for. What did the dashboard let someone do?</p>
+          <ul class="tile-meta">
+            <li>Key metric or dataset size</li>
+            <li>Tools: Tableau, [source data]</li>
+          </ul>
+          <div class="tile-links">
+            <a href="#">Live dashboard →</a>
+            <a href="#">Write-up →</a>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="tile-top">
+            <span class="badge badge-r">RStudio</span>
+            <span class="tile-index">02</span>
+          </div>
+          <h3>Project title — R</h3>
+          <p>What you analyzed, the method (regression, clustering, time series, etc.), and the finding worth remembering.</p>
+          <ul class="tile-meta">
+            <li>Key metric or dataset size</li>
+            <li>Tools: R, tidyverse, [package]</li>
+          </ul>
+          <div class="tile-links">
+            <a href="#">GitHub repo →</a>
+            <a href="#">Report (PDF) →</a>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="tile-top">
+            <span class="badge badge-sql">SQL</span>
+            <span class="tile-index">03</span>
+          </div>
+          <h3>Project title — SQL</h3>
+          <p>The business question, the schema you worked against, and a query or optimization worth highlighting.</p>
+          <ul class="tile-meta">
+            <li>Key metric or dataset size</li>
+            <li>Tools: PostgreSQL / MySQL / BigQuery</li>
+          </ul>
+          <div class="tile-links">
+            <a href="#">GitHub repo →</a>
+            <a href="#">Query walkthrough →</a>
+          </div>
+        </article>
+
+        <article class="tile tile-upcoming">
+          <div class="tile-top">
+            <span class="badge badge-powerbi">Power BI</span>
+            <span class="tile-index">04</span>
+          </div>
+          <h3>Project title — Power BI</h3>
+          <p>In progress. Short note on what it'll cover once it's live.</p>
+          <ul class="tile-meta">
+            <li>Status: building</li>
+            <li>Tools: Power BI, DAX</li>
+          </ul>
+          <div class="tile-links">
+            <span class="tile-soon">Coming soon</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="stack" class="section stack-section">
+      <div class="section-head">
+        <p class="eyebrow">/ toolkit</p>
+        <h2>Stack</h2>
+      </div>
+      <div class="stack-row">
+        <span class="stack-item">SQL</span>
+        <span class="stack-item">R / RStudio</span>
+        <span class="stack-item">Tableau</span>
+        <span class="stack-item">Power BI</span>
+        <span class="stack-item">Excel</span>
+        <span class="stack-item">Python</span>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-head">
+        <p class="eyebrow">/ about</p>
+        <h2>Background</h2>
+      </div>
+      <p class="about-text">Short bio — your program or major, what draws you to data work, and what kind of role or team you're looking for next. Two to four sentences is plenty.</p>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+      <p class="footer-line">WHERE status = <span class="str">'open_to_work'</span></p>
+      <div class="footer-links">
+        <a href="mailto:you@email.com">Email</a>
+        <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+        <a href="https://github.com/Darin-Lee04">GitHub</a>
+      </div>
+      <p class="footer-copy">© 2026 Darin Lee</p>
+    </div>
   </footer>
+
 </body>
 </html>
